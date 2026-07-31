@@ -6,7 +6,7 @@
 ##  Sobre mim
 
 - **Foco:** Desenvolvimento Web, Infraestrutura de TI e Business Intelligence
-- **Background:** Suporte Técnico e Infraestrutura de TI - **Prática:** Construir aplicações web responsivas e fluxos de automação eficientes.
+- **Background:** Suporte TI 
 - **Ativo desde:** 2023
 - **Site:** [https://alves404.com](https://alves404.com)
 - **E-mail:** jvitormagalhaes17@gmail.com
