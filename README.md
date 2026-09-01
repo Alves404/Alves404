@@ -1,17 +1,17 @@
 # João Vitor  · Alves404
-**Desenvolvedor · Suporte de TI · Dados & Automação**
+**Desenvolvedor**
 
 ---
 
 ##  Sobre mim
 
-- **Foco:** Desenvolvimento Web, Infraestrutura de TI e Business Intelligence
+- **Foco:** Desenvolvimento  
 - **Ativo desde:** 2023
 - **Site:** [https://alves404.com](https://alves404.com)
 - **E-mail:** jvitormagalhaes17@gmail.com
 ---
 
-## Skills de Tecnologias
+## Skills 
 - **Frontend:** React, TypeScript, JavaScript, HTML5, CSS3, Vite
 - **Backend & Banco de Dados:** Python, Ruby, MySQL, SQL
 - **Ferramentas & Outros:** Git, Google Apps Script, Power BI
