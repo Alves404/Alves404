@@ -14,7 +14,7 @@
 
 ## Skills
 
-- **Frontend & Web:** React, TypeScript, JavaScript (ES6+), HTML5, CSS3, Vite, Vercel
+- **Frontend & Web:** React, TypeScript, JavaScript (ES6+), HTML5, CSS3, Vite.
 - **Backend & Dados:** Python, SQL, Modelagem Relacional (ER), Pipelines ETL, RAG, Microsoft Power BI
 - **IA & Ecossistema:** Google Gemini, Modelos LLM e VLM, Google Apps Script, Google Workspace, Git/GitHub, Claude
 
