@@ -2,7 +2,6 @@
 **Análise & Desenvolvimento · Inteligência Artificial & Business Intelligence**
 
 ---
-
 ## Sobre mim
 
 - **Atuação:** Tecnologia da Informação no CRC-MT · Graduando em Análise e Desenvolvimento de Sistemas (UNIC)
@@ -13,7 +12,6 @@
 - **Site:** [https://alves404.com](https://alves404.com)
 - **E-mail:** jvitormagalhaes17@gmail.com
 
----
 
 ## Skills
 
@@ -34,8 +32,6 @@
     <img src="https://images.credly.com/size/340x340/images/9e06f40c-52fc-45fe-b9e4-0ac52da7b1d0/blob" width="120" alt="Google Business Intelligence Professional Certificate" />
   </a>
 </p>
-
----
 
 ## Contato
 
