@@ -20,7 +20,7 @@
 
 ## Certificações
 
-<p align="left"><img src="https://images.credly.com/size/340x340/images/782f33e7-c4b5-4d1d-a7ce-02f25b7b9a1e/blob" width="120" alt="Google AI Professional Certificate" />&nbsp;&nbsp;<a href="https://www.credly.com/badges/38109d90-4839-4765-923a-d3ba89c2314a"><img src="https://images.credly.com/size/340x340/images/9e06f40c-52fc-45fe-b9e4-0ac52da7b1d0/blob" width="120" alt="Google Business Intelligence Professional Certificate" /></a></p>
+<p align="left"><img src="https://images.credly.com/size/340x340/images/782f33e7-c4b5-4d1d-a7ce-02f25b7b9a1e/blob" width="120" alt="Google AI Professional Certificate" />&nbsp;&nbsp;<img src="https://images.credly.com/size/340x340/images/9e06f40c-52fc-45fe-b9e4-0ac52da7b1d0/blob" width="120" alt="Google Business Intelligence Professional Certificate" /></a></p>
 
 
 
