@@ -1,7 +1,6 @@
 # João Vitor · Alves404
-Análise & Desenvolvimento · Inteligência Artificial & Business Intelligence
+***Análise & Desenvolvimento · Inteligência Artificial & Business Intelligence***
 
----
 
 ## Sobre mim
 
