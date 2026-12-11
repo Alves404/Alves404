@@ -2,6 +2,7 @@
 **Análise & Desenvolvimento · Inteligência Artificial & Business Intelligence**
 
 ---
+
 ## Sobre mim
 
 - **Atuação:** Tecnologia da Informação no CRC-MT · Graduando em Análise e Desenvolvimento de Sistemas (UNIC)
@@ -12,6 +13,7 @@
 - **Site:** [https://alves404.com](https://alves404.com)
 - **E-mail:** jvitormagalhaes17@gmail.com
 
+---
 
 ## Skills
 
@@ -23,15 +25,9 @@
 
 ## Certificações
 
-<p align="left">
-  <a href="https://www.coursera.org/account/accomplishments/specialization/VXXI6ZHRENVR" target="_blank">
-    <img src="https://images.credly.com/size/340x340/images/782f33e7-c4b5-4d1d-a7ce-02f25b7b9a1e/blob" width="120" alt="Google AI Professional Certificate" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.credly.com/badges/38109d90-4839-4765-923a-d3ba89c2314a" target="_blank">
-    <img src="https://images.credly.com/size/340x340/images/9e06f40c-52fc-45fe-b9e4-0ac52da7b1d0/blob" width="120" alt="Google Business Intelligence Professional Certificate" />
-  </a>
-</p>
+<p align="left"><a href="https://www.coursera.org/account/accomplishments/specialization/VXXI6ZHRENVR"><img src="https://images.credly.com/size/340x340/images/782f33e7-c4b5-4d1d-a7ce-02f25b7b9a1e/blob" width="120" alt="Google AI Professional Certificate" /></a>&nbsp;&nbsp;<a href="https://www.credly.com/badges/38109d90-4839-4765-923a-d3ba89c2314a"><img src="https://images.credly.com/size/340x340/images/9e06f40c-52fc-45fe-b9e4-0ac52da7b1d0/blob" width="120" alt="Google Business Intelligence Professional Certificate" /></a></p>
+
+---
 
 ## Contato
 
