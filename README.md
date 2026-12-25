@@ -10,7 +10,7 @@
 - **Certificações:** Google AI Professional Certificate · Google Business Intelligence Professional Certificate
 - **Ativo desde:** 2023
 - **Site:** [https://alves404.com](https://alves404.com)
-- **E-mail:** jvitormagalhaes17@gmail.com
+- **E-mail:** jvitoralves24@gmail.com
 
 ## Skills
 
